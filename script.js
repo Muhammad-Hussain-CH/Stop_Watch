@@ -35,6 +35,7 @@ function start_func() {
             }
 
             }
+            
             startBtn.disabled=true;
     }
     ,10);
