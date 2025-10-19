@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+   
+body{
+   background:url(Assits/bg.png) ;
+   background-size: cover;
+   background-position: center;
+   background-attachment: fixed;
+    font-family: 'Fira Sans', sans-serif;
+}
+.container{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.Stop_Watch{
+    
+   
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   gap: 5px;
+    border-radius: 10px;
+    
+    padding: 20px 40px;
+   font-size: 150px;
+   
+    color: white;
+   /* margin: 30px 50px; */
+   /* font-size: 18px; */
+   width: auto;
+  margin: 40px 20px;
+
+ 
+}
+span{
+   
+   /* margin: 10px; */
+    border-radius: 10px;
+
+ 
+    text-align: center;
+    
+   
+}
+.item_display{
+    /* background: #2804f3a1; */
+    font-size: 70px;
+   height: 110px;
+   align-items: center;
+  
+    border-radius: 10px;
+    width: 150px;
+  
+    text-align: center;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width:40%;
+   height: 180px;
+    
+}
+button{
+    height: 70px;
+     width: 110px; 
+    border-radius: 10px;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+   
+    color: white; 
+}
+.reset{
+    background: #ff0000c7;
+}   
+.start{
+    background: #00ff00c7;
+}
+.stop{
+    background: #000000c7;
+}
+
+#colon{
+    font-size: 50px;
+    color: white;
+
+    margin-bottom: 40px;
+}
+
+
