@@ -34,8 +34,8 @@ function start_func() {
                 minute.innerHTML=min;
             }
 
-        }
-        startBtn.disabled=true;
+            }
+            startBtn.disabled=true;
     }
     ,10);
     
@@ -44,6 +44,8 @@ function start_func() {
 function stop_func() {
     clearInterval(interval);
     startBtn.disabled=false;
+   
+     
 }
 
 function reset_func() {
@@ -55,6 +57,7 @@ function reset_func() {
     second.innerHTML="00";
     millisecond.innerHTML="00";
     startBtn.disabled=false;
+   
 
 }
 
